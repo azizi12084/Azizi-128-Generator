@@ -1,0 +1,25 @@
+Algorithm Azizi-128 Generator
+
+Input: seed (256-bit)
+
+Split seed into:
+    key = first 128 bits
+    nonce = last 128 bits
+
+Initialize:
+    for i from 0 to 15:
+        state[i] = key[i] XOR nonce[i]
+
+Loop forever:
+    a = SBOX[state[0]]
+    b = SBOX[state[5]]
+    c = SBOX[state[10]]
+
+    output_byte = a XOR b XOR state[15]
+
+    f = a XOR (b << 1) XOR (c >> 1)
+
+    Shift state left by one position
+    state[15] = f
+
+    Return output_byte

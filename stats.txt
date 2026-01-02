@@ -1,0 +1,8 @@
+Statistical Test: Monobit Test
+
+Total bits: 1,000,000
+Zeros: 499,495
+Ones: 500,505
+Difference: 0.101%
+
+Result: The distribution of zeros and ones is approximately balanced, indicating no significant bias.
